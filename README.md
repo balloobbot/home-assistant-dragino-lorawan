@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This repository is archived. [tomfrenzel/home-assistant-dragino-lorawan](https://github.com/tomfrenzel/home-assistant-dragino-lorawan) continues the development of this integration. Install it from there.
+
 [![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=balloobbot&repository=home-assistant-dragino-lorawan&category=integration)
 
 # Dragino LoRaWAN
